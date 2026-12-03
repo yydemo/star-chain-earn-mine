@@ -34,7 +34,7 @@ gh repo create star-chain-earn-mine --public --source=. --remote=origin --push
 
 - [ ] 已填写 `README.md` 顶部的 `<OOMWOO>` 真实仓库地址（第 6 节） / Filled in the real repository URL for `<OOMWOO>` in `README.md` (section 6)
 - [ ] 确认 `docs/guangzhou_semi.md` / `docs/hardware_mod.md` 中的产业事实仍是最新（联网核实日期见文档内） / Confirmed the industry facts in `docs/guangzhou_semi.md` / `docs/hardware_mod.md` are still current (verification dates are in the documents)
-- [ ] 可选：补充 `LICENSE`（建议 MIT 或 Apache-2.0） / Optional: add a `LICENSE` (MIT or Apache-2.0 suggested)
+- [x] `LICENSE` 为 MIT / `LICENSE` is MIT
 - [ ] 可选：补一张 `assets/` 架构图到 README / Optional: add an `assets/` architecture diagram to the README
 
 ## 仓库内容速览 / Repository overview

@@ -272,3 +272,9 @@ git clone https://github.com/<OOMWOO>/OOMWOO   # 见 docs 选型 / see the optio
 - `simulation/snaps/` — 集尘盒摄像快照 PNG（运行生成） / Dust-box camera snapshot PNGs (generated at run time)
 - `assets/` — 架构与改装可视化图 / Architecture and modification diagrams
 - `pptx/宇宙挖矿机器人/` — 演示文稿源文件（STORY.md / DESIGN.md / slides）与生成的 .pptx / Presentation sources (STORY.md / DESIGN.md / slides) and the generated .pptx
+
+## 许可证 / License
+
+本仓库以 MIT 许可证发布。软件按原样提供，不提供任何担保；作者不就使用本仓库内容产生的索赔、损害或其他责任负责。全文见 `LICENSE`。
+
+This repository is released under the MIT License. The software is provided as is, without warranty. The author is not liable for claims, damages, or other liability arising from use of this repository. See `LICENSE`.
